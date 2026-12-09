@@ -47,7 +47,7 @@ Get the latest packages from the [1167 releases page](https://github.com/chijenp
 
 ## Limits
 
-- The overload behaviour of the preamp and the line amplifier is a fitted approximation of the full circuit solver, not a circuit solution. Known deviations from the full solver are listed in the release notes and in [`docs/research/urei-1176.md`](docs/research/urei-1176.md).
+- The overload behaviour of the preamp and the line amplifier is a fitted approximation of the full circuit solver, not a circuit solution. Known deviations from the full solver are listed in the release notes.
 - On G and J, at 4:1 with a very hot input (+22 to +26 dBu at the plug-in's input), the reference circuit has -53 to -61 dBc of third harmonic from Q1's gate junctions that the fast engine does not produce. On F the line amplifier clips first at those levels, and the fast engine matches the reference there.
 - J's output transformer has no winding data (Approximation), and two of its part values are ambiguous on the sheet.
 - The level trims, the S/C HPF and the panel colours are choices made for this plug-in, not hardware.
@@ -81,5 +81,3 @@ The snapshot utility additionally checks plug-in parameter laws, the Attack Off 
 cmake --build build --target plugin1167_snapshot
 ./build/plugin1167_snapshot_artefacts/Release/plugin1167_snapshot docs
 ```
-
-The hardware circuit sources and modelling boundaries are documented in [`docs/reference/schematic.md`](docs/reference/schematic.md). Research sources, measured results, and known limitations are in [`docs/research/urei-1176.md`](docs/research/urei-1176.md).
